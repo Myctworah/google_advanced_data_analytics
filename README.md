@@ -4,39 +4,7 @@ This repository contains my practical notebook work from the **Google Advanced D
 
 The notebooks document guided practice and course activities in data exploration, data preparation, statistics, hypothesis testing and regression analysis. They are organised by topic and a suggested learning sequence so that the work is easier to navigate.
 
-> **Progress note:** My training progress is through Course 4. The separate portfolio project has not yet been completed and will be added when ready. The topic folders below are an organisational structure; they do not claim that every notebook belongs to a particular numbered Coursera course.
-
-## Repository structure
-
-```text
-google-advanced-data-analytics/
-├── README.md
-├── 01_Waze_Project/
-│   ├── 01_Waze_Course_1_Foundations_Project.ipynb
-│   ├── 02_Waze_Course_2_Exploratory_Data_Analysis.ipynb
-│   └── 03_Waze_Course_3_Hypothesis_Testing.ipynb
-├── 02_Python_and_Data_Analysis_Foundations/
-│   ├── 01_Compute_Descriptive_Statistics.ipynb
-│   ├── 02_Probability_Distributions_in_Python.ipynb
-│   └── 03_Sampling_with_Python.ipynb
-├── 03_Exploratory_Data_Analysis_and_Data_Quality/
-│   ├── 01_Unicorn_Companies_EDA.ipynb
-│   └── 02_Validate_and_Clean_Unicorn_Companies.ipynb
-├── 04_Statistics_and_Inference/
-│   ├── 01_Explore_Descriptive_Statistics.ipynb
-│   ├── 02_Explore_Probability_Distributions_and_Outliers.ipynb
-│   ├── 03_Explore_Sampling_and_Central_Limit_Theorem.ipynb
-│   ├── 04_Confidence_Intervals_in_Python.ipynb
-│   ├── 05_Explore_Confidence_Intervals.ipynb
-│   ├── 06_Conduct_a_Hypothesis_Test.ipynb
-│   ├── 07_Explore_Hypothesis_Testing.ipynb
-│   └── 08_One_Way_and_Two_Way_ANOVA.ipynb
-└── 05_Regression_Analysis/
-    ├── 01_Explore_Linear_Regression.ipynb
-    ├── 02_Run_Simple_Linear_Regression.ipynb
-    ├── 03_Evaluate_Simple_Linear_Regression.ipynb
-    ├── 04_Perform_Multiple_Linear_Regression.ipynb
-    └── 05_Interpret_Multiple_Regression_Results.ipynb
+> **Progress note:** My training progress is through Course 4. The separate portfolio project has not yet been completed and will be added when ready. 
 ```
 
 ## What the notebooks cover
@@ -81,6 +49,10 @@ The notebooks use Python and Jupyter Notebook, with libraries including **Pandas
 ## Portfolio project
 
 The programme's portfolio project is not included yet. This section will be updated when I complete it, with a dedicated folder, project overview, analysis workflow, findings and recommendations.
+
+## Learning Objective
+
+My goal is to strengthen my practical data analytics skills, develop sound statistical reasoning and build confidence in using Python to explore data, solve analytical problems and communicate insights.
 
 ## About
 
