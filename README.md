@@ -4,7 +4,7 @@ This repository contains my practical notebook work from the **Google Advanced D
 
 The notebooks document guided practice and course activities in data exploration, data preparation, statistics, hypothesis testing and regression analysis. They are organised by topic and a suggested learning sequence so that the work is easier to navigate.
 
-> **Progress note:** My training progress is through Course 4. The separate portfolio project has not yet been completed and will be added when ready. 
+> **Progress note:** My training progress is through Course 5. The separate portfolio project has not yet been completed and will be added when ready. 
 ```
 
 ## What the notebooks cover
@@ -13,7 +13,7 @@ The notebooks document guided practice and course activities in data exploration
 - **Course 1 — Foundations of Data Science:** initial inspection of the Waze dataset, data types, summary information and missing-value comparisons.
 - **Course 2 — Go Beyond the Numbers: Translate Data into Insights:** exploratory data analysis, cleaning, visualisation and churn-related exploration.
 - **Course 3 — The Power of Statistics:** statistical exploration and hypothesis testing for the Waze project.
-
+- **Course 4 — Regression Analysis:** Exploratory data analysis, checking model assumptions, building a binomial logistic regression model and evaluating its performance to predict user churn.
 ### 2. Python and data analysis foundations
 - Computing descriptive statistics with Python.
 - Working with probability distributions.
@@ -34,6 +34,13 @@ The notebooks document guided practice and course activities in data exploration
 - Exploring relationships and regression assumptions.
 - Building and evaluating simple linear regression models.
 - Building and interpreting multiple linear regression models.
+
+### 6. Machine Learning Activities
+
+Practical activities involving NBA player performance data and predictive modelling.
+
+- **Feature Engineering:** Preparing NBA player data and developing useful features to predict whether a player's career will last at least five years.
+- **Naive Bayes Classification:** Building a Naive Bayes model using player features to predict career longevity.
 
 ## Tools and libraries represented in the notebooks
 
