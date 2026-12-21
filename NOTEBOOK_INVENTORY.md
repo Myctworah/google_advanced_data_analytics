@@ -25,4 +25,6 @@ This file records how the supplied notebooks were grouped. Folder order is a sug
 | 05 Regression | Evaluate Simple Linear Regression | Model fit, assumptions, coefficients and uncertainty |
 | 05 Regression | Perform Multiple Linear Regression | Multiple OLS predictors, assumptions and multicollinearity |
 | 05 Regression | Interpret Multiple Regression Results | Holdout sample and interpretation of a multiple regression model |
-
+| 01 Waze Project | Waze Course 4 — Regression Analysis | EDA, logistic regression modelling and evaluation for Waze user churn |
+| 06 Machine Learning | Perform Feature Engineering | NBA player data preparation and feature creation for predicting five-year career longevity |
+| 06 Machine Learning | Build a Naive Bayes Model | Naive Bayes classification using NBA player features to predict career longevity |
